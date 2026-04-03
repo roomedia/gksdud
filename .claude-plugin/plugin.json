@@ -1,0 +1,21 @@
+{
+  "name": "gksdud",
+  "version": "1.0.0",
+  "description": "Korean-English keyboard layout converter for Claude Code — auto-detects wrong IME input and provides QWERTY conversion",
+  "author": {
+    "name": "roomedia"
+  },
+  "repository": "https://github.com/roomedia/gksdud",
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "hangul",
+    "keyboard",
+    "layout",
+    "IME",
+    "dubeolsik",
+    "qwerty",
+    "한영",
+    "한영변환"
+  ]
+}
